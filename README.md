@@ -21,7 +21,10 @@ Struktur_Data/
     Template_Tree.cpp
 
 Latihan_Pemrograman/
-  NureCodeCenter/
+  README.md
+  Romannum.py
+  calculator.c
+  prime.py
 ```
 
 ### Subjects
@@ -47,7 +50,7 @@ Latihan_Pemrograman/
 
 ## Additional practice
 
-[NureCodeCenter](./Latihan_Pemrograman/NureCodeCenter) contains a calculator, Roman numeral converter, and prime-number exercise.
+[Latihan_Pemrograman](./Latihan_Pemrograman) contains a calculator, Roman numeral converter, and prime-number exercise.
 
 ## Build and run
 
@@ -70,7 +73,7 @@ g++ "Struktur_Data\Praktikum\BST_Integer.cpp" -o BST_Integer.exe
 Run a Python exercise:
 
 ```powershell
-python "Latihan_Pemrograman\NureCodeCenter\prime.py"
+python "Latihan_Pemrograman\prime.py"
 ```
 
 ## Naming conventions
