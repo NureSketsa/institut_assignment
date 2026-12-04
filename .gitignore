@@ -1,8 +1,9 @@
 # only allow c and c++
-
 *.exe
 *.json
+*.bin
+tempCodeRunnerFile.cpp
+.vscode/
 !.gitignore
 tempCodeRunnerFile.c
 soal-praktikum-daspro
-Latihan
